@@ -1,0 +1,1062 @@
+{
+ "tolerance": 2,
+ "_about": "new-layout-v2 navy mockup (1344x756, screen 30,18,1285x720 resampled to 1280x720). Stock panel open, frozen at x1 (PauseReason.Fader).",
+ "preds": {
+  "sky": "b > r + 15 and b > 150",
+  "navy": "r < 90 and b < 140 and b > r + 10",
+  "light": "r > 175 and g > 175 and b > 175",
+  "btn": "45 < r < 75 and 95 < b < 125 and 66 < g < 95",
+  "green": "g > r + 60 and g > 120",
+  "blue": "b > 200 and r < 80 and 110 < g < 175",
+  "cream": "r > 200 and g > 195 and b > 170",
+  "orange": "r > 200 and 120 < g < 200 and b < 120",
+  "padpaper": "r > 225 and g > 215 and b > 190",
+  "teal": "g > 120 and b > 120 and r < 80"
+ },
+ "pieces": {
+  "navy corner": [
+   {
+    "name": "bar right y8",
+    "kind": "edge",
+    "axis": "row",
+    "at": 8,
+    "from": 470,
+    "to": 525,
+    "until": "sky"
+   },
+   {
+    "name": "bar right y38",
+    "kind": "edge",
+    "axis": "row",
+    "at": 38,
+    "from": 470,
+    "to": 525,
+    "until": "sky"
+   },
+   {
+    "name": "bar bottom x200",
+    "kind": "edge",
+    "axis": "col",
+    "at": 200,
+    "from": 25,
+    "to": 60,
+    "until": "sky"
+   },
+   {
+    "name": "bar bottom x163",
+    "kind": "edge",
+    "axis": "col",
+    "at": 163,
+    "from": 25,
+    "to": 60,
+    "until": "sky"
+   },
+   {
+    "name": "ring right y78",
+    "kind": "edge",
+    "axis": "row",
+    "at": 78,
+    "from": 175,
+    "to": 130,
+    "until": "not sky"
+   },
+   {
+    "name": "ring right y110",
+    "kind": "edge",
+    "axis": "row",
+    "at": 110,
+    "from": 175,
+    "to": 120,
+    "until": "not sky"
+   },
+   {
+    "name": "ring bottom x125",
+    "kind": "edge",
+    "axis": "col",
+    "at": 125,
+    "from": 175,
+    "to": 100,
+    "until": "not sky"
+   },
+   {
+    "name": "pause",
+    "kind": "box",
+    "box": [
+     170,
+     5,
+     216,
+     42
+    ],
+    "where": "green"
+   },
+   {
+    "name": "chip",
+    "kind": "box",
+    "box": [
+     372,
+     8,
+     492,
+     38
+    ],
+    "where": "35 < r < 60 and 70 < g < 100 and 80 < b < 105 and g > r + 25"
+   },
+   {
+    "name": "x1 text",
+    "kind": "box",
+    "box": [
+     221,
+     14,
+     248,
+     32
+    ],
+    "where": "light"
+   },
+   {
+    "name": "x4 text",
+    "kind": "box",
+    "box": [
+     340,
+     14,
+     368,
+     32
+    ],
+    "where": "light"
+   },
+   {
+    "name": "pause glyph",
+    "kind": "box",
+    "box": [
+     180,
+     13,
+     209,
+     33
+    ],
+    "where": "light"
+   },
+   {
+    "name": "chip text",
+    "kind": "box",
+    "box": [
+     380,
+     14,
+     481,
+     32
+    ],
+    "where": "r > 120 and g > 160"
+   },
+   {
+    "name": "x2",
+    "kind": "box",
+    "box": [
+     254,
+     5,
+     294,
+     37
+    ],
+    "where": "btn"
+   },
+   {
+    "name": "x4",
+    "kind": "box",
+    "box": [
+     334,
+     5,
+     374,
+     37
+    ],
+    "where": "btn"
+   }
+  ],
+  "nav": [
+   {
+    "name": "col right y300",
+    "kind": "edge",
+    "axis": "row",
+    "at": 300,
+    "from": 88,
+    "to": 115,
+    "until": "not navy"
+   },
+   {
+    "name": "col right y500",
+    "kind": "edge",
+    "axis": "row",
+    "at": 500,
+    "from": 88,
+    "to": 115,
+    "until": "not navy"
+   },
+   {
+    "name": "col bottom x50",
+    "kind": "edge",
+    "axis": "col",
+    "at": 50,
+    "from": 630,
+    "to": 660,
+    "until": "not navy"
+   },
+   {
+    "name": "blue btn",
+    "kind": "box",
+    "box": [
+     0,
+     150,
+     110,
+     232
+    ],
+    "where": "blue"
+   },
+   {
+    "name": "btn1",
+    "kind": "box",
+    "box": [
+     6,
+     227,
+     92,
+     291
+    ],
+    "where": "btn"
+   },
+   {
+    "name": "cap1",
+    "kind": "box",
+    "box": [
+     14,
+     267,
+     84,
+     287
+    ],
+    "where": "r > 170 and g > 170 and b > 170"
+   },
+   {
+    "name": "btn2",
+    "kind": "box",
+    "box": [
+     6,
+     295,
+     92,
+     359
+    ],
+    "where": "btn"
+   },
+   {
+    "name": "cap2",
+    "kind": "box",
+    "box": [
+     14,
+     335,
+     84,
+     355
+    ],
+    "where": "r > 170 and g > 170 and b > 170"
+   },
+   {
+    "name": "btn3",
+    "kind": "box",
+    "box": [
+     6,
+     363,
+     92,
+     427
+    ],
+    "where": "btn"
+   },
+   {
+    "name": "cap3",
+    "kind": "box",
+    "box": [
+     14,
+     403,
+     84,
+     423
+    ],
+    "where": "r > 170 and g > 170 and b > 170"
+   },
+   {
+    "name": "btn4",
+    "kind": "box",
+    "box": [
+     6,
+     431,
+     92,
+     495
+    ],
+    "where": "btn"
+   },
+   {
+    "name": "cap4",
+    "kind": "box",
+    "box": [
+     14,
+     471,
+     84,
+     491
+    ],
+    "where": "r > 170 and g > 170 and b > 170"
+   },
+   {
+    "name": "btn5",
+    "kind": "box",
+    "box": [
+     6,
+     499,
+     92,
+     563
+    ],
+    "where": "btn"
+   },
+   {
+    "name": "cap5",
+    "kind": "box",
+    "box": [
+     14,
+     539,
+     84,
+     559
+    ],
+    "where": "r > 170 and g > 170 and b > 170"
+   },
+   {
+    "name": "btn6",
+    "kind": "box",
+    "box": [
+     6,
+     567,
+     92,
+     631
+    ],
+    "where": "btn"
+   },
+   {
+    "name": "cap6",
+    "kind": "box",
+    "box": [
+     14,
+     607,
+     84,
+     627
+    ],
+    "where": "r > 170 and g > 170 and b > 170"
+   },
+   {
+    "name": "cap0",
+    "kind": "box",
+    "box": [
+     14,
+     199,
+     99,
+     215
+    ],
+    "where": "r > 170 and g > 170 and b > 170"
+   }
+  ],
+  "slots sign": [
+   {
+    "name": "left y75",
+    "kind": "edge",
+    "axis": "row",
+    "at": 75,
+    "from": 190,
+    "to": 215,
+    "until": "not sky"
+   },
+   {
+    "name": "right y75",
+    "kind": "edge",
+    "axis": "row",
+    "at": 75,
+    "from": 455,
+    "to": 430,
+    "until": "not sky"
+   },
+   {
+    "name": "top x300",
+    "kind": "edge",
+    "axis": "col",
+    "at": 300,
+    "from": 46,
+    "to": 70,
+    "until": "not sky"
+   },
+   {
+    "name": "bottom x260",
+    "kind": "edge",
+    "axis": "col",
+    "at": 260,
+    "from": 110,
+    "to": 85,
+    "until": "not sky"
+   },
+   {
+    "name": "cream",
+    "kind": "box",
+    "box": [
+     195,
+     48,
+     450,
+     100
+    ],
+    "where": "cream"
+   },
+   {
+    "name": "text",
+    "kind": "ink",
+    "box": [
+     212,
+     62,
+     435,
+     86
+    ],
+    "thr": 110
+   },
+   {
+    "name": "rods y50",
+    "kind": "runs",
+    "axis": "row",
+    "at": 52,
+    "from": 200,
+    "to": 440,
+    "where": "r < 70 and b < 120"
+   },
+   {
+    "name": "knob L",
+    "kind": "box",
+    "box": [
+     208,
+     55,
+     228,
+     72
+    ],
+    "where": "r < 100 and b < 140 and not (b > r + 15 and b > 150)"
+   }
+  ],
+  "store sign": [
+   {
+    "name": "left y140",
+    "kind": "edge",
+    "axis": "row",
+    "at": 140,
+    "from": 262,
+    "to": 285,
+    "until": "not sky"
+   },
+   {
+    "name": "right y140",
+    "kind": "edge",
+    "axis": "row",
+    "at": 140,
+    "from": 510,
+    "to": 485,
+    "until": "not sky"
+   },
+   {
+    "name": "top x380",
+    "kind": "edge",
+    "axis": "col",
+    "at": 380,
+    "from": 108,
+    "to": 130,
+    "until": "not sky"
+   },
+   {
+    "name": "bottom x380",
+    "kind": "edge",
+    "axis": "col",
+    "at": 380,
+    "from": 164,
+    "to": 145,
+    "until": "not sky"
+   },
+   {
+    "name": "orange",
+    "kind": "box",
+    "box": [
+     265,
+     110,
+     510,
+     165
+    ],
+    "where": "orange"
+   },
+   {
+    "name": "text",
+    "kind": "ink",
+    "box": [
+     290,
+     128,
+     480,
+     152
+    ],
+    "thr": 110
+   },
+   {
+    "name": "rods y105",
+    "kind": "runs",
+    "axis": "row",
+    "at": 105,
+    "from": 280,
+    "to": 490,
+    "where": "r < 70 and b < 120"
+   },
+   {
+    "name": "cap L",
+    "kind": "box",
+    "box": [
+     285,
+     110,
+     312,
+     123
+    ],
+    "where": "not sky"
+   }
+  ],
+  "calendar": [
+   {
+    "name": "pad0 top x545",
+    "kind": "edge",
+    "axis": "col",
+    "at": 548,
+    "from": 0,
+    "to": 40,
+    "until": "not sky"
+   },
+   {
+    "name": "pad0 bottom x545",
+    "kind": "edge",
+    "axis": "col",
+    "at": 548,
+    "from": 95,
+    "to": 50,
+    "until": "not sky"
+   },
+   {
+    "name": "today bottom x664",
+    "kind": "edge",
+    "axis": "col",
+    "at": 664,
+    "from": 95,
+    "to": 60,
+    "until": "(g > 120 and b > 120 and r < 80) or (r < 70 and b < 110)"
+   },
+   {
+    "name": "fri",
+    "kind": "ink",
+    "box": [
+     532,
+     24,
+     564,
+     37
+    ],
+    "thr": 120
+   },
+   {
+    "name": "num2",
+    "kind": "ink",
+    "box": [
+     532,
+     40,
+     564,
+     64
+    ],
+    "thr": 120
+   },
+   {
+    "name": "thu",
+    "kind": "ink",
+    "box": [
+     800,
+     24,
+     834,
+     37
+    ],
+    "thr": 120
+   },
+   {
+    "name": "num8",
+    "kind": "ink",
+    "box": [
+     800,
+     40,
+     834,
+     64
+    ],
+    "thr": 120
+   },
+   {
+    "name": "mon",
+    "kind": "box",
+    "box": [
+     663,
+     17,
+     701,
+     32
+    ],
+    "where": "r > 190 and g > 190 and b > 190"
+   },
+   {
+    "name": "num5",
+    "kind": "box",
+    "box": [
+     663,
+     33,
+     701,
+     62
+    ],
+    "where": "r > 190 and g > 190 and b > 190"
+   },
+   {
+    "name": "pad0 paper",
+    "kind": "box",
+    "box": [
+     527,
+     14,
+     568,
+     80
+    ],
+    "where": "padpaper"
+   },
+   {
+    "name": "pad1 paper",
+    "kind": "box",
+    "box": [
+     571,
+     14,
+     612,
+     80
+    ],
+    "where": "padpaper"
+   },
+   {
+    "name": "pad2 paper",
+    "kind": "box",
+    "box": [
+     615,
+     14,
+     656,
+     80
+    ],
+    "where": "padpaper"
+   },
+   {
+    "name": "pad4 paper",
+    "kind": "box",
+    "box": [
+     709,
+     14,
+     750,
+     80
+    ],
+    "where": "padpaper"
+   },
+   {
+    "name": "pad5 paper",
+    "kind": "box",
+    "box": [
+     753,
+     14,
+     794,
+     80
+    ],
+    "where": "padpaper"
+   },
+   {
+    "name": "pad6 paper",
+    "kind": "box",
+    "box": [
+     796,
+     14,
+     837,
+     80
+    ],
+    "where": "padpaper"
+   },
+   {
+    "name": "today teal",
+    "kind": "box",
+    "box": [
+     655,
+     0,
+     708,
+     95
+    ],
+    "where": "teal"
+   }
+  ],
+  "top right": [
+   {
+    "name": "bar left y25",
+    "kind": "edge",
+    "axis": "row",
+    "at": 25,
+    "from": 995,
+    "to": 1030,
+    "until": "not sky"
+   },
+   {
+    "name": "bar bottom x1150",
+    "kind": "edge",
+    "axis": "col",
+    "at": 1150,
+    "from": 65,
+    "to": 30,
+    "until": "not sky"
+   },
+   {
+    "name": "money pill",
+    "kind": "box",
+    "box": [
+     1015,
+     5,
+     1122,
+     46
+    ],
+    "where": "r > 220 and 150 < g < 215 and b < 110"
+   },
+   {
+    "name": "heart pill",
+    "kind": "box",
+    "box": [
+     1118,
+     5,
+     1180,
+     46
+    ],
+    "where": "r > 190 and g < 110 and b < 130"
+   },
+   {
+    "name": "gear icon",
+    "kind": "box",
+    "box": [
+     1226,
+     6,
+     1264,
+     46
+    ],
+    "where": "r > 170 and g > 170 and b > 170"
+   },
+   {
+    "name": "money text",
+    "kind": "ink",
+    "box": [
+     1053,
+     14,
+     1110,
+     37
+    ],
+    "thr": 110
+   },
+   {
+    "name": "four",
+    "kind": "box",
+    "box": [
+     1152,
+     14,
+     1170,
+     37
+    ],
+    "where": "r > 215 and g > 215 and b > 215"
+   }
+  ],
+  "stock panel": [
+   {
+    "name": "panel left y230",
+    "kind": "edge",
+    "axis": "row",
+    "at": 230,
+    "from": 1000,
+    "to": 1030,
+    "until": "r + g + b < 450"
+   },
+   {
+    "name": "navy strip y300",
+    "kind": "edge",
+    "axis": "row",
+    "at": 300,
+    "from": 1258,
+    "to": 1279,
+    "until": "r < 60 and b > 60 and b < 100"
+   },
+   {
+    "name": "card left y230",
+    "kind": "edge",
+    "axis": "row",
+    "at": 230,
+    "from": 1013,
+    "to": 1030,
+    "until": "r + g + b < 450"
+   },
+   {
+    "name": "card right y230",
+    "kind": "edge",
+    "axis": "row",
+    "at": 230,
+    "from": 1256,
+    "to": 1235,
+    "until": "r + g + b < 450"
+   },
+   {
+    "name": "card1 top x1140",
+    "kind": "edge",
+    "axis": "col",
+    "at": 1140,
+    "from": 142,
+    "to": 160,
+    "until": "r + g + b < 450"
+   },
+   {
+    "name": "card2 top x1140",
+    "kind": "edge",
+    "axis": "col",
+    "at": 1140,
+    "from": 332,
+    "to": 350,
+    "until": "r + g + b < 450"
+   },
+   {
+    "name": "stock",
+    "kind": "ink",
+    "box": [
+     1100,
+     70,
+     1185,
+     100
+    ],
+    "thr": 110
+   },
+   {
+    "name": "find",
+    "kind": "ink",
+    "box": [
+     1040,
+     116,
+     1230,
+     142
+    ],
+    "thr": 110
+   },
+   {
+    "name": "bread",
+    "kind": "ink",
+    "box": [
+     1056,
+     155,
+     1110,
+     182
+    ],
+    "thr": 110
+   },
+   {
+    "name": "facts",
+    "kind": "ink",
+    "box": [
+     1046,
+     183,
+     1200,
+     200
+    ],
+    "thr": 110
+   },
+   {
+    "name": "total",
+    "kind": "ink",
+    "box": [
+     1026,
+     300,
+     1100,
+     320
+    ],
+    "thr": 110
+   },
+   {
+    "name": "milk",
+    "kind": "ink",
+    "box": [
+     1056,
+     345,
+     1140,
+     375
+    ],
+    "thr": 110
+   }
+  ],
+  "todo note": [
+   {
+    "name": "left y120",
+    "kind": "edge",
+    "axis": "row",
+    "at": 120,
+    "from": 795,
+    "to": 815,
+    "until": "r + g + b < 250"
+   },
+   {
+    "name": "right y120",
+    "kind": "edge",
+    "axis": "row",
+    "at": 120,
+    "from": 1010,
+    "to": 990,
+    "until": "r + g + b < 360"
+   },
+   {
+    "name": "top x900",
+    "kind": "edge",
+    "axis": "col",
+    "at": 900,
+    "from": 85,
+    "to": 100,
+    "until": "r + g + b < 360"
+   },
+   {
+    "name": "title",
+    "kind": "ink",
+    "box": [
+     812,
+     96,
+     850,
+     117
+    ],
+    "thr": 110
+   },
+   {
+    "name": "text",
+    "kind": "ink",
+    "box": [
+     832,
+     126,
+     930,
+     142
+    ],
+    "thr": 110
+   },
+   {
+    "name": "count",
+    "kind": "ink",
+    "box": [
+     950,
+     126,
+     1000,
+     142
+    ],
+    "thr": 110
+   },
+   {
+    "name": "bar fill",
+    "kind": "box",
+    "box": [
+     828,
+     145,
+     1000,
+     158
+    ],
+    "where": "g > 140 and r < 100"
+   }
+  ],
+  "ac tab": [
+   {
+    "name": "left y140",
+    "kind": "edge",
+    "axis": "row",
+    "at": 140,
+    "from": 755,
+    "to": 775,
+    "until": "r + g + b < 330"
+   },
+   {
+    "name": "top x768",
+    "kind": "edge",
+    "axis": "col",
+    "at": 768,
+    "from": 118,
+    "to": 135,
+    "until": "r + g + b < 330"
+   },
+   {
+    "name": "disc",
+    "kind": "box",
+    "box": [
+     770,
+     130,
+     800,
+     160
+    ],
+    "where": "r < 70 and b < 100"
+   }
+  ],
+  "basement plus": [
+   {
+    "name": "button",
+    "kind": "box",
+    "box": [
+     495,
+     565,
+     640,
+     640
+    ],
+    "where": "g > 120 and r < 90 and b < 140"
+   },
+   {
+    "name": "label",
+    "kind": "box",
+    "box": [
+     520,
+     578,
+     615,
+     616
+    ],
+    "where": "r > 215 and g > 215 and b > 215"
+   }
+  ],
+  "tooltip": [
+   {
+    "name": "top x600",
+    "kind": "edge",
+    "axis": "col",
+    "at": 600,
+    "from": 655,
+    "to": 675,
+    "until": "r + g + b > 600"
+   },
+   {
+    "name": "left y690",
+    "kind": "edge",
+    "axis": "row",
+    "at": 690,
+    "from": 270,
+    "to": 300,
+    "until": "r + g + b > 600"
+   },
+   {
+    "name": "right y690",
+    "kind": "edge",
+    "axis": "row",
+    "at": 690,
+    "from": 840,
+    "to": 800,
+    "until": "r + g + b > 600"
+   },
+   {
+    "name": "line1",
+    "kind": "ink",
+    "box": [
+     292,
+     670,
+     818,
+     688
+    ],
+    "thr": 120
+   },
+   {
+    "name": "line2",
+    "kind": "ink",
+    "box": [
+     292,
+     689,
+     818,
+     706
+    ],
+    "thr": 120
+   }
+  ]
+ }
+}

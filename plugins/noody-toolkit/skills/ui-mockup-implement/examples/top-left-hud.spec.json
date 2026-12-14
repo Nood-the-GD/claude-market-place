@@ -1,0 +1,579 @@
+{
+ "tolerance": 2,
+ "_about": "Probes from the first run (top-left HUD vs mockup 4.png, 1280x720 reference, Stock panel open, morning sky). Edit the coordinates for a new mockup; keep the shape.",
+ "preds": {
+  "sky": "b > r + 15 and b > 150",
+  "paper": "r > 215 and g > 190",
+  "card": "r > 200 and g > 150 and (r + g + b) / 3 > 170"
+ },
+ "pieces": {
+  "speed plank": [
+   {
+    "name": "right y8",
+    "kind": "edge",
+    "axis": "row",
+    "at": 8,
+    "from": 470,
+    "to": 560,
+    "until": "sky"
+   },
+   {
+    "name": "right y22",
+    "kind": "edge",
+    "axis": "row",
+    "at": 22,
+    "from": 470,
+    "to": 560,
+    "until": "sky"
+   },
+   {
+    "name": "right y38",
+    "kind": "edge",
+    "axis": "row",
+    "at": 38,
+    "from": 470,
+    "to": 560,
+    "until": "sky"
+   },
+   {
+    "name": "bottom x200",
+    "kind": "edge",
+    "axis": "col",
+    "at": 200,
+    "from": 20,
+    "to": 60,
+    "until": "sky"
+   },
+   {
+    "name": "bottom x300",
+    "kind": "edge",
+    "axis": "col",
+    "at": 300,
+    "from": 20,
+    "to": 60,
+    "until": "sky"
+   },
+   {
+    "name": "bottom x420",
+    "kind": "edge",
+    "axis": "col",
+    "at": 420,
+    "from": 20,
+    "to": 60,
+    "until": "sky"
+   },
+   {
+    "name": "bottom x480",
+    "kind": "edge",
+    "axis": "col",
+    "at": 480,
+    "from": 20,
+    "to": 60,
+    "until": "sky"
+   }
+  ],
+  "hours tag": [
+   {
+    "name": "paper y14",
+    "kind": "runs",
+    "axis": "row",
+    "at": 14,
+    "from": 372,
+    "to": 499,
+    "where": "paper",
+    "min": 20
+   },
+   {
+    "name": "paper y22",
+    "kind": "runs",
+    "axis": "row",
+    "at": 22,
+    "from": 372,
+    "to": 499,
+    "where": "paper",
+    "min": 20
+   },
+   {
+    "name": "paper y30",
+    "kind": "runs",
+    "axis": "row",
+    "at": 30,
+    "from": 372,
+    "to": 499,
+    "where": "paper",
+    "min": 20
+   },
+   {
+    "name": "text",
+    "kind": "ink",
+    "box": [
+     386,
+     14,
+     482,
+     30
+    ],
+    "thr": 120
+   }
+  ],
+  "speed buttons text": [
+   {
+    "name": "x2",
+    "kind": "ink",
+    "box": [
+     264,
+     15,
+     288,
+     31
+    ],
+    "thr": 120
+   },
+   {
+    "name": "x3",
+    "kind": "ink",
+    "box": [
+     304,
+     15,
+     328,
+     31
+    ],
+    "thr": 120
+   },
+   {
+    "name": "x4",
+    "kind": "ink",
+    "box": [
+     344,
+     15,
+     368,
+     31
+    ],
+    "thr": 120
+   }
+  ],
+  "slots sign": [
+   {
+    "name": "left y60",
+    "kind": "edge",
+    "axis": "row",
+    "at": 60,
+    "from": 180,
+    "to": 300,
+    "until": "not sky"
+   },
+   {
+    "name": "left y75",
+    "kind": "edge",
+    "axis": "row",
+    "at": 75,
+    "from": 180,
+    "to": 300,
+    "until": "not sky"
+   },
+   {
+    "name": "left y90",
+    "kind": "edge",
+    "axis": "row",
+    "at": 90,
+    "from": 180,
+    "to": 300,
+    "until": "not sky"
+   },
+   {
+    "name": "right y60",
+    "kind": "edge",
+    "axis": "row",
+    "at": 60,
+    "from": 400,
+    "to": 480,
+    "until": "sky"
+   },
+   {
+    "name": "right y75",
+    "kind": "edge",
+    "axis": "row",
+    "at": 75,
+    "from": 400,
+    "to": 480,
+    "until": "sky"
+   },
+   {
+    "name": "right y90",
+    "kind": "edge",
+    "axis": "row",
+    "at": 90,
+    "from": 400,
+    "to": 480,
+    "until": "sky"
+   },
+   {
+    "name": "top x260",
+    "kind": "edge",
+    "axis": "col",
+    "at": 260,
+    "from": 46,
+    "to": 70,
+    "until": "not sky"
+   },
+   {
+    "name": "top x330",
+    "kind": "edge",
+    "axis": "col",
+    "at": 330,
+    "from": 46,
+    "to": 70,
+    "until": "not sky"
+   },
+   {
+    "name": "top x400",
+    "kind": "edge",
+    "axis": "col",
+    "at": 400,
+    "from": 46,
+    "to": 70,
+    "until": "not sky"
+   },
+   {
+    "name": "bottom x260",
+    "kind": "edge",
+    "axis": "col",
+    "at": 260,
+    "from": 80,
+    "to": 110,
+    "until": "sky"
+   },
+   {
+    "name": "bottom x330",
+    "kind": "edge",
+    "axis": "col",
+    "at": 330,
+    "from": 80,
+    "to": 110,
+    "until": "sky"
+   },
+   {
+    "name": "bottom x400",
+    "kind": "edge",
+    "axis": "col",
+    "at": 400,
+    "from": 80,
+    "to": 110,
+    "until": "sky"
+   },
+   {
+    "name": "ropes y48",
+    "kind": "runs",
+    "axis": "row",
+    "at": 48,
+    "from": 180,
+    "to": 500,
+    "where": "not sky"
+   },
+   {
+    "name": "text",
+    "kind": "ink",
+    "box": [
+     224,
+     62,
+     428,
+     84
+    ],
+    "thr": 120
+   }
+  ],
+  "store sign": [
+   {
+    "name": "row y100",
+    "kind": "runs",
+    "axis": "row",
+    "at": 100,
+    "from": 250,
+    "to": 530,
+    "where": "not sky"
+   },
+   {
+    "name": "row y118",
+    "kind": "runs",
+    "axis": "row",
+    "at": 118,
+    "from": 250,
+    "to": 530,
+    "where": "not sky"
+   },
+   {
+    "name": "row y124",
+    "kind": "runs",
+    "axis": "row",
+    "at": 124,
+    "from": 250,
+    "to": 530,
+    "where": "not sky"
+   },
+   {
+    "name": "row y140",
+    "kind": "runs",
+    "axis": "row",
+    "at": 140,
+    "from": 250,
+    "to": 530,
+    "where": "not sky"
+   },
+   {
+    "name": "row y155",
+    "kind": "runs",
+    "axis": "row",
+    "at": 155,
+    "from": 250,
+    "to": 530,
+    "where": "not sky"
+   },
+   {
+    "name": "row y162",
+    "kind": "runs",
+    "axis": "row",
+    "at": 162,
+    "from": 250,
+    "to": 530,
+    "where": "not sky"
+   },
+   {
+    "name": "plank top/bottom x390",
+    "kind": "runs",
+    "axis": "col",
+    "at": 390,
+    "from": 100,
+    "to": 171,
+    "where": "not sky"
+   },
+   {
+    "name": "text",
+    "kind": "ink",
+    "box": [
+     300,
+     128,
+     480,
+     154
+    ],
+    "thr": 80
+   }
+  ],
+  "nav cards": [
+   {
+    "name": "warehouse icon",
+    "kind": "ink",
+    "box": [
+     28,
+     173,
+     68,
+     199
+    ],
+    "thr": 110
+   },
+   {
+    "name": "warehouse caption",
+    "kind": "ink",
+    "box": [
+     14,
+     203,
+     76,
+     217
+    ],
+    "thr": 100
+   },
+   {
+    "name": "warehouse paper left",
+    "kind": "edge",
+    "axis": "row",
+    "at": 185,
+    "from": 0,
+    "to": 106,
+    "until": "card"
+   },
+   {
+    "name": "shop icon",
+    "kind": "ink",
+    "box": [
+     28,
+     241,
+     68,
+     267
+    ],
+    "thr": 110
+   },
+   {
+    "name": "shop caption",
+    "kind": "ink",
+    "box": [
+     14,
+     271,
+     76,
+     285
+    ],
+    "thr": 100
+   },
+   {
+    "name": "shop paper left",
+    "kind": "edge",
+    "axis": "row",
+    "at": 253,
+    "from": 0,
+    "to": 106,
+    "until": "card"
+   },
+   {
+    "name": "calendar icon",
+    "kind": "ink",
+    "box": [
+     28,
+     309,
+     68,
+     335
+    ],
+    "thr": 110
+   },
+   {
+    "name": "calendar caption",
+    "kind": "ink",
+    "box": [
+     14,
+     339,
+     76,
+     353
+    ],
+    "thr": 100
+   },
+   {
+    "name": "calendar paper left",
+    "kind": "edge",
+    "axis": "row",
+    "at": 321,
+    "from": 0,
+    "to": 106,
+    "until": "card"
+   },
+   {
+    "name": "staff icon",
+    "kind": "ink",
+    "box": [
+     28,
+     377,
+     68,
+     403
+    ],
+    "thr": 110
+   },
+   {
+    "name": "staff caption",
+    "kind": "ink",
+    "box": [
+     14,
+     407,
+     76,
+     421
+    ],
+    "thr": 100
+   },
+   {
+    "name": "staff paper left",
+    "kind": "edge",
+    "axis": "row",
+    "at": 389,
+    "from": 0,
+    "to": 106,
+    "until": "card"
+   },
+   {
+    "name": "news icon",
+    "kind": "ink",
+    "box": [
+     28,
+     445,
+     68,
+     471
+    ],
+    "thr": 110
+   },
+   {
+    "name": "news caption",
+    "kind": "ink",
+    "box": [
+     14,
+     475,
+     76,
+     489
+    ],
+    "thr": 100
+   },
+   {
+    "name": "news paper left",
+    "kind": "edge",
+    "axis": "row",
+    "at": 457,
+    "from": 0,
+    "to": 106,
+    "until": "card"
+   },
+   {
+    "name": "upgrade icon",
+    "kind": "ink",
+    "box": [
+     28,
+     513,
+     68,
+     539
+    ],
+    "thr": 110
+   },
+   {
+    "name": "upgrade caption",
+    "kind": "ink",
+    "box": [
+     14,
+     543,
+     76,
+     557
+    ],
+    "thr": 100
+   },
+   {
+    "name": "upgrade paper left",
+    "kind": "edge",
+    "axis": "row",
+    "at": 525,
+    "from": 0,
+    "to": 106,
+    "until": "card"
+   },
+   {
+    "name": "info icon",
+    "kind": "ink",
+    "box": [
+     28,
+     581,
+     68,
+     607
+    ],
+    "thr": 110
+   },
+   {
+    "name": "info caption",
+    "kind": "ink",
+    "box": [
+     14,
+     611,
+     76,
+     625
+    ],
+    "thr": 100
+   },
+   {
+    "name": "info paper left",
+    "kind": "edge",
+    "axis": "row",
+    "at": 593,
+    "from": 0,
+    "to": 106,
+    "until": "card"
+   }
+  ]
+ }
+}
