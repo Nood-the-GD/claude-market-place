@@ -1,0 +1,69 @@
+{
+ "sph": [
+  12,
+  6
+ ],
+ "cyl_verts": 12,
+ "bev_seg_max": 1,
+ "curve_res": 0,
+ "curve_pts": 7,
+ "sph_ovr": {
+  "Hat": [
+   10,
+   6
+  ],
+  "BowSide": [
+   8,
+   4
+  ],
+  "BowKnot": [
+   8,
+   4
+  ],
+  "BowWing": [
+   10,
+   5
+  ]
+ },
+ "cyl_ovr": {
+  "PadDot": 8,
+  "Neck": 8
+ },
+ "bev_cap": {
+  "Neck": 0,
+  "Leg": 0,
+  "UpperArm": 0,
+  "PadDot": 0,
+  "Pocket": 0,
+  "Apron": 0,
+  "TagFace": 0,
+  "ApronTab": 0,
+  "CuffPatch": 0,
+  "Torso": 2,
+  "Forearm": 2,
+  "ForearmButton": 1
+ },
+ "cuts": {
+  "Head": 1,
+  "FaceScreen": 1
+ },
+ "rseg": {
+  "Head": 2,
+  "FaceScreen": 1
+ },
+ "grid": {
+  "skirt": [
+   16,
+   3
+  ],
+  "apron": [
+   9,
+   3
+  ],
+  "pocket": [
+   5,
+   2
+  ]
+ },
+ "area_fix": true
+}

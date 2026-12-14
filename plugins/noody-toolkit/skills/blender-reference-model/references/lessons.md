@@ -41,3 +41,21 @@ Triangles
   It applies modifiers: save a copy first.
 - The budget formulas in `budget.py` reproduced the measured chef total within 4 triangles (21,136 vs 21,132)
   once the head was entered as measured.
+
+Low-poly (5k version of the chef robot: 4,634 triangles, 60/71 checks)
+- Profile: spheres 12x6 (10x6 hat puffs, 8x4 small bow blobs), cylinders 12 sides, bevels 1 segment (2 on the torso
+  and forearm), no bevel on tiny parts, head rhead cuts 1 / seg 2, skirt grid 16x3, smile tube curve_res 0 with 7
+  points: `examples/chefbot/lod_5k.json`.
+- Set `area_fix: true`: an n-gon inscribed in the true circle shrinks every silhouette (12 sides: -3.4% at the flat
+  sides); area_fix grows the radius so the polygon keeps the circle's area.
+- With 12 sides the side edges meet at exactly 30 deg, so a Bevel modifier at the default 30 deg limit chamfered
+  every side edge and ate the silhouette (1.4 cm on the cuffs); `cyl()` now raises the limit above 360/n.
+- One-segment bevels on blocks expose what is behind them (more belt under the torso, more upper arm next to the
+  forearm): keep 2 segments on blocks whose edges border a visible part. Bevel caps match by longest name prefix,
+  so a cap for `Forearm` also hits `ForearmButton` unless that has its own entry.
+- budget.py badly underestimates rhead at low cuts (432 measured vs 300 planned at cuts 1 / seg 2; 972 at cuts 2):
+  measure the head right after its step.
+- Expect a few checks to move by one pixel (0.4 cm): three borderline edges (neck top, bow tie top in the side view,
+  head top-front corner in the side view) went from 0.7 to 1.1 cm and no head setting fixed them. Report them as
+  low-poly facet errors.
+- The cull gives back less on a low-poly build (5,160 -> 4,634, -10%): plan with `--cull 0.1`.

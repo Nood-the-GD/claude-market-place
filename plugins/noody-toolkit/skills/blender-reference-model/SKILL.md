@@ -63,6 +63,8 @@ the user's objects - build in the model's own collection.
 8. Lower the biggest rows until the verdict is OK (estimate after cull <= 90% of the limit, raw total <= 110%).
    Write the resolutions to `WD/lod.json`. Show the user the budget table by group.
    If the user names a different limit or "no limit", use that; for sprite-only renders the count barely matters.
+   For a true low-poly target (~5k) start from `examples/chefbot/lod_5k.json` (12-sided primitives, 1-segment
+   bevels, `area_fix`) and read the low-poly part of `references/lessons.md`.
 
 ## Phase C - Build, one region per step, check every step
 

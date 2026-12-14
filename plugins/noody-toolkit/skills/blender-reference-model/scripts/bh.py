@@ -14,7 +14,10 @@ PAL = {p[1]: p[2] for p in CFG['palette']}            # material name -> sRGB 0-
 LOD_DEFAULT = dict(
     sph=[24, 12],        # UV sphere segments x rings  (528 tris)
     cyl_verts=32,        # cylinder verts around       (124 tris, +128 per bevel segment)
-    bev_seg_max=2,       # cap on every bevel's segments (rounded box with 2 = 108 tris)
+    bev_seg_max=2,       # cap on every bevel's segments (rounded box with 2 = 108 tris); 0 = remove bevels
+    curve_res=4,         # bevel_resolution of tube curves (smile, wires); 0 = 4-sided tube
+    curve_pts=17,        # points along short tube curves
+    area_fix=False,      # low-poly: grow polygon radii so each section keeps the true circle's area (12 sides: +2.3%)
     sph_ovr={},          # name-prefix -> [seg, rings]   e.g. {"Eye": [24, 12], "HatCore": [16, 8]}
     cyl_ovr={},          # name-prefix -> verts
     bev_cap={},          # name-prefix -> max bevel segments (overrides bev_seg_max, up or down)
@@ -32,6 +35,11 @@ def _ovr(table, name):
         if name.startswith(k) and (best is None or len(k) > len(best[0])):
             best = (k, v)
     return None if best is None else best[1]
+
+
+def area_k(n):
+    """radius factor that gives an n-gon the area of the circle (silhouette stays true on average)"""
+    return math.sqrt(2 * math.pi / (n * math.sin(2 * math.pi / n))) if LOD.get('area_fix') else 1.0
 
 
 def bev_cap_for(name):
@@ -79,7 +87,7 @@ def _finish(ob, m, bevel=0.0, seg=2, smooth=True, harden=True):
     coll().objects.link(ob)
     if m:
         ob.data.materials.append(mat(m))
-    if bevel > 0:
+    if bevel > 0 and bev_cap_for(ob.name) > 0:          # cap 0 = no bevel at all (hard low-poly edges)
         bm = ob.modifiers.new('Bevel', 'BEVEL'); bm.width = bevel
         bm.segments = max(1, min(seg, bev_cap_for(ob.name)))
         bm.limit_method = 'ANGLE'; bm.harden_normals = harden
@@ -111,12 +119,17 @@ def cyl(name, r, depth, loc, m, rot=(0, 0, 0), bevel=0.01, seg=2, verts=None, r2
     """cylinder along local Z. r2: bottom radius (cone). ry: y radius (ellipse). verts default = LOD."""
     kill(name)
     verts = _ovr(LOD['cyl_ovr'], name) or verts or LOD['cyl_verts']
-    bm = bmesh.new()
-    bmesh.ops.create_cone(bm, cap_ends=True, segments=verts, radius1=r if r2 is None else r2, radius2=r, depth=depth)
+    bm = bmesh.new(); k = area_k(verts)
+    bmesh.ops.create_cone(bm, cap_ends=True, segments=verts, radius1=k * (r if r2 is None else r2), radius2=k * r,
+                          depth=depth)
     if ry:
         for v in bm.verts:
             v.co.y *= ry / r
-    return _finish(_obj(name, bm, loc, rot), m, bevel, seg)
+    ob = _finish(_obj(name, bm, loc, rot), m, bevel, seg)
+    for md in ob.modifiers:          # bevel only the rims: with few sides the side edges pass the 30 deg limit
+        if md.type == 'BEVEL':       # and get chamfered, which eats the silhouette (12 sides = exactly 30 deg)
+            md.angle_limit = math.radians(max(30.0, 360.0 / verts + 5.0))
+    return ob
 
 
 def sph(name, rad, loc, m, rot=(0, 0, 0), seg=None, rings=None, cut_below=None):
@@ -125,8 +138,9 @@ def sph(name, rad, loc, m, rot=(0, 0, 0), seg=None, rings=None, cut_below=None):
     o_ = _ovr(LOD['sph_ovr'], name)
     seg, rings = o_ if o_ else (seg or LOD['sph'][0], rings or LOD['sph'][1])
     bm = bmesh.new(); bmesh.ops.create_uvsphere(bm, u_segments=seg, v_segments=rings, radius=1.0)
+    kx, kz = area_k(seg), area_k(2 * rings)
     for v in bm.verts:
-        v.co.x *= rad[0]; v.co.y *= rad[1]; v.co.z *= rad[2]
+        v.co.x *= rad[0] * kx; v.co.y *= rad[1] * kx; v.co.z *= rad[2] * kz
     if cut_below is not None:
         bmesh.ops.bisect_plane(bm, geom=bm.verts[:] + bm.edges[:] + bm.faces[:], plane_co=(0, 0, cut_below),
                                plane_no=(0, 0, 1), clear_inner=True)
@@ -185,6 +199,8 @@ def grid_mesh(name, P, nu, nv, m=None, closed_u=False, cap=None):
 
 
 def add_bevel(ob, width, seg=2, angle=None):
+    if bev_cap_for(ob.name) <= 0:
+        return None
     md = ob.modifiers.new('Bevel', 'BEVEL'); md.width = width; md.segments = max(1, min(seg, bev_cap_for(ob.name)))
     md.limit_method = 'ANGLE'
     if angle:
@@ -207,9 +223,12 @@ def finalize():
         if o is not rt and o.parent is None:
             o.parent = rt; o.matrix_parent_inverse = Matrix.Identity(4)
     for o in coll().all_objects:
-        for md in o.modifiers:
+        for md in list(o.modifiers):
             if md.type == 'BEVEL':
-                md.segments = max(1, min(md.segments, bev_cap_for(o.name)))
+                if bev_cap_for(o.name) <= 0:
+                    o.modifiers.remove(md)
+                else:
+                    md.segments = max(1, min(md.segments, bev_cap_for(o.name)))
     bpy.context.view_layer.update()
 
 

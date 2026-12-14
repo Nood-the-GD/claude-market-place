@@ -8,6 +8,7 @@ Set `image` in `ref.json` to the sheet's path before use.
 |---|---|
 | `ref.json` | panels, label exclusion, palette with shading rules, scale, camera D 4.3 m / eye height 1.26 m |
 | `lod.json` | the 20k resolution profile used |
+| `lod_5k.json`, `plan_5k.json` | the low-poly profile: 5,160 before cull, 4,634 after, 60/71 checks |
 | `plan.json` | budget plan (`budget.py`: 21,136 before cull, ~18k after; measured 21,132 -> 17,330) |
 | `s1_head.py` | head (`rhead` with convex face), face plate, eyes, smile curve, ear rings + caps |
 | `s2_hat.py` | wedge hat band, core + 6 puffs + top puff, all under a `Hat` empty |

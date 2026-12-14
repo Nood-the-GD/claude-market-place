@@ -12,9 +12,9 @@ fs.location=(0,0,1.300)
 EYE=dict(x=0.136,z=1.292,rx=0.035,rz=0.0635)
 e=sph('Eye',(EYE['rx'],0.014,EYE['rz']),(-EYE['x'],face_y(EYE['x'],0.006),EYE['z']),'black',rot=(0,0,math.degrees(math.atan(-2*HEAD['c']*EYE['x'])))); mirror(e)
 kill('Smile')
-cu=bpy.data.curves.new('Smile','CURVE'); cu.dimensions='3D'; cu.bevel_depth=0.0068; cu.bevel_resolution=4; cu.use_fill_caps=True
+cu=bpy.data.curves.new('Smile','CURVE'); cu.dimensions='3D'; cu.bevel_depth=0.0068; cu.bevel_resolution=LOD['curve_res']; cu.use_fill_caps=True
 sp_=cu.splines.new('POLY'); SM=dict(hw=0.053,z=1.209,k=11.5)
-xs=[-SM['hw']+2*SM['hw']*i/16 for i in range(17)]
+n_=LOD['curve_pts']-1; xs=[-SM['hw']+2*SM['hw']*i/n_ for i in range(n_+1)]
 pts=[(x,face_y(x,0.009),SM['z']+SM['k']*x*x) for x in xs]
 sp_.points.add(len(pts)-1)
 for p,c in zip(sp_.points,pts): p.co=(*c,1)
