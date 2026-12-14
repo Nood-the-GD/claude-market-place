@@ -1,0 +1,23 @@
+{
+  "image": "/ABS/PATH/TO/chefbot_sheet.webp",
+  "height_m": 2.0,
+  "collection": "ChefBot",
+  "root": "ChefBot_Root",
+  "panels": {"front": [18, 646, 17, 590], "left": [18, 646, 607, 1181], "back": [666, 1292, 17, 590], "top": [666, 1292, 607, 1181]},
+  "exclude": {"front": [[0, 160, 0, 60]], "left": [[0, 160, 0, 60]], "back": [[0, 160, 0, 60]], "top": [[0, 160, 0, 60]]},
+  "border": 4,
+  "bg": {"sat": 14, "bright": 215},
+  "default": "c",
+  "palette": [
+    ["c", "cream",  [250, 232, 214]],
+    ["r", "red",    [228, 82, 66],  "r-g>75"],
+    ["y", "yellow", [245, 187, 68], "(g-b>85)&(r-g<75)&(g>140)"],
+    ["k", "dark",   [86, 60, 53],   "(mean<120)&(r-g<45)"],
+    ["k", "black",  [30, 26, 24],   "(mean<120)&(r-g<45)"]
+  ],
+  "m_per_px": {"front": 0.0036364, "left": 0.0036232},
+  "camera": {
+    "D": 4.3, "HC": 1.26,
+    "views": {"front": {"cx": 313.5, "ground_row": 555.5}, "left": {"cx": 314.0, "ground_row": 560.5}}
+  }
+}

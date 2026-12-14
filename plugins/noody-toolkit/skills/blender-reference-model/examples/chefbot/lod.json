@@ -1,0 +1,9 @@
+{
+  "sph": [24, 12],
+  "cyl_verts": 32,
+  "bev_seg_max": 2,
+  "sph_ovr": {"Eye": [24, 12], "Hat": [20, 10], "BowSide": [16, 8], "BowKnot": [16, 8]},
+  "cyl_ovr": {"PadDot": 16},
+  "bev_cap": {"Torso": 3},
+  "grid": {"skirt": [48, 8], "apron": [21, 8], "pocket": [13, 4]}
+}

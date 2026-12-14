@@ -1,0 +1,8 @@
+[
+ ["puff_front","front","c",[200,430,0,94],"LRT"],
+ ["band_front","front","r",[240,390,88,125],"LRTB"],
+ ["puff_side","left","c",[235,425,0,97],"LRT"],
+ ["band_side","left","r",[250,392,95,135],"LR"],
+ ["band_side_f","left","r",[268,282,90,130],"TB"],
+ ["band_side_b","left","r",[352,368,100,140],"TB"]
+]

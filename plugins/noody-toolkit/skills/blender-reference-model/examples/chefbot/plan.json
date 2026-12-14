@@ -1,0 +1,243 @@
+[
+ {
+  "name": "Head",
+  "group": "head",
+  "type": "fixed",
+  "cuts": 5,
+  "seg": 4,
+  "tris": 1680,
+  "note": "rhead cuts 5 seg 4, measured"
+ },
+ {
+  "name": "FaceScreen",
+  "group": "head",
+  "type": "fixed",
+  "cuts": 5,
+  "seg": 3,
+  "tris": 608,
+  "note": "rhead cuts 5 seg 3, measured"
+ },
+ {
+  "name": "Eye",
+  "group": "head",
+  "type": "sphere",
+  "seg": 24,
+  "rings": 12,
+  "mirror": true
+ },
+ {
+  "name": "Smile",
+  "group": "head",
+  "type": "curve",
+  "tris": 404
+ },
+ {
+  "name": "EarRing",
+  "group": "head",
+  "type": "cyl",
+  "verts": 32,
+  "bevel_seg": 2,
+  "mirror": true
+ },
+ {
+  "name": "EarCap",
+  "group": "head",
+  "type": "cyl",
+  "verts": 32,
+  "bevel_seg": 2,
+  "mirror": true
+ },
+ {
+  "name": "HatBand",
+  "group": "hat",
+  "type": "cyl",
+  "verts": 32,
+  "bevel_seg": 2
+ },
+ {
+  "name": "HatCore+Lobes+Top",
+  "group": "hat",
+  "type": "sphere",
+  "seg": 20,
+  "rings": 10,
+  "count": 8
+ },
+ {
+  "name": "Neck",
+  "group": "body",
+  "type": "cyl",
+  "verts": 32,
+  "bevel_seg": 0
+ },
+ {
+  "name": "Torso",
+  "group": "body",
+  "type": "box",
+  "bevel_seg": 3
+ },
+ {
+  "name": "ShirtFront",
+  "group": "body",
+  "type": "box",
+  "bevel_seg": 2
+ },
+ {
+  "name": "Collar",
+  "group": "body",
+  "type": "box",
+  "bevel_seg": 2,
+  "mirror": true
+ },
+ {
+  "name": "TagRim+TagFace",
+  "group": "body",
+  "type": "box",
+  "bevel_seg": 2,
+  "count": 2
+ },
+ {
+  "name": "BowWing",
+  "group": "body",
+  "type": "sphere",
+  "seg": 24,
+  "rings": 12,
+  "mirror": true
+ },
+ {
+  "name": "BowKnot",
+  "group": "body",
+  "type": "sphere",
+  "seg": 16,
+  "rings": 8
+ },
+ {
+  "name": "Belt",
+  "group": "body",
+  "type": "cyl",
+  "verts": 32,
+  "bevel_seg": 2
+ },
+ {
+  "name": "ShoulderPad",
+  "group": "body",
+  "type": "sphere",
+  "seg": 24,
+  "rings": 12,
+  "mirror": true
+ },
+ {
+  "name": "PadDot",
+  "group": "body",
+  "type": "cyl",
+  "verts": 16,
+  "bevel_seg": 2,
+  "mirror": true
+ },
+ {
+  "name": "Skirt",
+  "group": "skirt",
+  "type": "grid",
+  "nu": 48,
+  "nv": 8,
+  "closed": true,
+  "caps": true,
+  "bevel_seg": 2
+ },
+ {
+  "name": "Apron",
+  "group": "skirt",
+  "type": "grid",
+  "nu": 21,
+  "nv": 8,
+  "solidify": true,
+  "bevel_seg": 2
+ },
+ {
+  "name": "Pocket",
+  "group": "skirt",
+  "type": "grid",
+  "nu": 13,
+  "nv": 4,
+  "solidify": true,
+  "bevel_seg": 2
+ },
+ {
+  "name": "ApronTab+BowTails",
+  "group": "skirt",
+  "type": "box",
+  "bevel_seg": 2,
+  "count": 3
+ },
+ {
+  "name": "BowSide knot+loops",
+  "group": "skirt",
+  "type": "sphere",
+  "seg": 16,
+  "rings": 8,
+  "count": 3
+ },
+ {
+  "name": "UpperArm",
+  "group": "arms",
+  "type": "cyl",
+  "verts": 32,
+  "bevel_seg": 0,
+  "mirror": true
+ },
+ {
+  "name": "Forearm+Button+Palm",
+  "group": "arms",
+  "type": "box",
+  "bevel_seg": 2,
+  "mirror": true,
+  "count": 3
+ },
+ {
+  "name": "Finger0-3+Thumb",
+  "group": "arms",
+  "type": "box",
+  "bevel_seg": 2,
+  "mirror": true,
+  "count": 5
+ },
+ {
+  "name": "Cuff",
+  "group": "arms",
+  "type": "cyl",
+  "verts": 32,
+  "bevel_seg": 2,
+  "mirror": true
+ },
+ {
+  "name": "Leg",
+  "group": "legs",
+  "type": "cyl",
+  "verts": 32,
+  "bevel_seg": 0,
+  "mirror": true
+ },
+ {
+  "name": "AnkleCuff",
+  "group": "legs",
+  "type": "cyl",
+  "verts": 32,
+  "bevel_seg": 2,
+  "mirror": true
+ },
+ {
+  "name": "CuffPatchF+S",
+  "group": "legs",
+  "type": "box",
+  "bevel_seg": 2,
+  "mirror": true,
+  "count": 2
+ },
+ {
+  "name": "Shoe",
+  "group": "legs",
+  "type": "half_sphere",
+  "seg": 24,
+  "rings": 12,
+  "mirror": true
+ }
+]
