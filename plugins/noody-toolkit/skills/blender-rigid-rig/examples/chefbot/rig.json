@@ -1,0 +1,183 @@
+{
+ "rig_name": "ChefBot_Rig",
+ "mesh_name": "ChefBot_Mesh",
+ "root": "ChefBotLP_Root",
+ "remove": ["Hat", "ChefBotLP_Root"],
+ "ignore": [],
+ "bones": [
+  {
+   "name": "Root",
+   "parent": null,
+   "head": [0, 0, 0],
+   "tail": [0, 0.2, 0],
+   "roll_z": "Z",
+   "parts": []
+  },
+  {
+   "name": "Hips",
+   "parent": "Root",
+   "head": [0, 0, 0.56],
+   "tail": [0, 0, 0.64],
+   "roll_z": "-Y",
+   "parts": ["Skirt", "Apron", "ApronTab", "Pocket", "Belt", "BowSideKnot", "BowSideLoopB", "BowSideLoopF", "BowSideTailB", "BowSideTailF"]
+  },
+  {
+   "name": "Spine",
+   "parent": "Hips",
+   "head": [0, 0, 0.64],
+   "tail": [0, -0.03, 0.84],
+   "roll_z": "-Y",
+   "parts": ["Torso", "ShirtFront", "Collar", "BowKnot", "BowWing", "TagFace", "TagRim"]
+  },
+  {
+   "name": "Neck",
+   "parent": "Spine",
+   "head": [0, -0.03, 0.84],
+   "tail": [0, -0.03, 0.93],
+   "roll_z": "-Y",
+   "parts": ["Neck"]
+  },
+  {
+   "name": "Head",
+   "parent": "Neck",
+   "head": [0, -0.03, 0.93],
+   "tail": [0, -0.03, 1.42],
+   "roll_z": "-Y",
+   "parts": ["Head", "FaceScreen", "Eye", "Smile", "EarCap", "EarRing"]
+  },
+  {
+   "name": "Hat",
+   "parent": "Head",
+   "head": [0, 0.02, 1.46],
+   "tail": [0, 0.02, 1.86],
+   "roll_z": "-Y",
+   "parts": ["HatBand", "HatCore", "HatTop", "HatLobe0", "HatLobe1", "HatLobe2", "HatLobe3", "HatLobe4", "HatLobe5"]
+  },
+  {
+   "name": "Shoulder.",
+   "parent": "Spine",
+   "head": [0.18, 0.03, 0.8],
+   "tail": [0.27, 0.03, 0.8],
+   "roll_z": "Z",
+   "parts": ["ShoulderPad", "PadDot"]
+  },
+  {
+   "name": "UpperArm.",
+   "parent": "Shoulder.",
+   "head": [0.27, 0.03, 0.8],
+   "tail": [0.44, 0.03, 0.8],
+   "roll_z": "Z",
+   "parts": ["UpperArm"]
+  },
+  {
+   "name": "LowerArm.",
+   "parent": "UpperArm.",
+   "head": [0.44, 0.03, 0.8],
+   "tail": [0.68, 0.03, 0.81],
+   "roll_z": "Z",
+   "parts": ["Forearm", "ForearmButton", "Cuff"]
+  },
+  {
+   "name": "Hand.",
+   "parent": "LowerArm.",
+   "head": [0.68, 0.03, 0.81],
+   "tail": [0.78, 0.03, 0.82],
+   "roll_z": "Z",
+   "parts": ["Palm"]
+  },
+  {
+   "name": "Fingers.",
+   "parent": "Hand.",
+   "head": [0.78, 0.03, 0.82],
+   "tail": [0.92, 0.03, 0.82],
+   "roll_z": "Z",
+   "parts": ["Finger0", "Finger1", "Finger2", "Finger3"]
+  },
+  {
+   "name": "Thumb.",
+   "parent": "Hand.",
+   "head": [0.7, -0.01, 0.77],
+   "tail": [0.805, -0.015, 0.745],
+   "roll_z": "Z",
+   "parts": ["Thumb"]
+  },
+  {
+   "name": "UpperLeg.",
+   "parent": "Hips",
+   "head": [0.17, 0, 0.48],
+   "tail": [0.17, 0, 0.26],
+   "roll_z": "-Y",
+   "parts": ["Leg"]
+  },
+  {
+   "name": "LowerLeg.",
+   "parent": "UpperLeg.",
+   "head": [0.17, 0, 0.26],
+   "tail": [0.17, 0, 0.12],
+   "roll_z": "-Y",
+   "parts": ["AnkleCuff", "CuffPatchF", "CuffPatchS"]
+  },
+  {
+   "name": "Foot.",
+   "parent": "LowerLeg.",
+   "head": [0.17, 0, 0.12],
+   "tail": [0.17, -0.2, 0.03],
+   "roll_z": "Z",
+   "parts": ["Shoe"]
+  }
+ ],
+ "sweeps": [
+  {
+   "name": "leg forward",
+   "bone": "UpperLeg.L",
+   "axis": "X",
+   "toward": "-Y",
+   "movers": ["UpperLeg.L", "LowerLeg.L"],
+   "against": ["Hips"],
+   "to": 60
+  },
+  {
+   "name": "leg backward",
+   "bone": "UpperLeg.L",
+   "axis": "X",
+   "toward": "Y",
+   "movers": ["UpperLeg.L", "LowerLeg.L"],
+   "against": ["Hips"],
+   "to": 60
+  },
+  {
+   "name": "left arm down",
+   "bone": "UpperArm.L",
+   "axis": "Y",
+   "toward": "-Z",
+   "movers": ["LowerArm.L", "Hand.L", "Fingers.L", "Thumb.L"],
+   "against": ["Hips", "Spine"],
+   "to": 90
+  },
+  {
+   "name": "right arm down",
+   "bone": "UpperArm.R",
+   "axis": "Y",
+   "toward": "-Z",
+   "movers": ["LowerArm.R", "Hand.R", "Fingers.R", "Thumb.R"],
+   "against": ["Hips", "Spine"],
+   "to": 90
+  }
+ ],
+ "poses": {
+  "walk": [
+   ["UpperLeg.L", "X", 25, "-Y"],
+   ["LowerLeg.L", "X", 20, "Y"],
+   ["UpperLeg.R", "X", 25, "Y"],
+   ["LowerLeg.R", "X", 15, "Y"],
+   ["UpperArm.L", "Y", 50, "-Z"],
+   ["UpperArm.R", "Y", 50, "-Z"]
+  ],
+  "wave": [
+   ["UpperArm.L", "Y", 15, "Z"],
+   ["LowerArm.L", "Y", 75, "Z"],
+   ["UpperArm.R", "Y", 50, "-Z"],
+   ["Head", "Y", 8, "X"]
+  ]
+ }
+}
